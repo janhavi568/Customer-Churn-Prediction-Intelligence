@@ -1,8 +1,13 @@
 import sqlite3
 import pandas as pd
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--input", required=True)
+args = parser.parse_args()
 
 # Load the main customer dataset
-df_customers = pd.read_csv("data/E Commerce Dataset.csv")
+df_customers = pd.read_csv(args.input)
 
 # Create a secondary customer feedback table
 df_feedback = pd.DataFrame({

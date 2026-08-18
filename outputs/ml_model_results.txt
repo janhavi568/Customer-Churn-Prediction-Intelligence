@@ -1,0 +1,13 @@
+DAY 8 - LINEAR REGRESSION RESULTS
+----------------------------------
+Selected Feature: Tenure
+Intercept: 0.32168107504027665
+Weight: -0.015126885504806831
+
+Confusion Matrix:
+True Positive (TP): 0
+True Negative (TN): 4682
+False Positive (FP): 0
+False Negative (FN): 948
+
+Accuracy: 0.8316163410301953

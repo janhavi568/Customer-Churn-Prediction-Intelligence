@@ -1,9 +1,10 @@
 import pandas as pd
+import argparse
 from ydata_profiling import ProfileReport
 
 
-def generate_profile():
-    df = pd.read_csv("data/E Commerce Dataset.csv")
+def generate_profile(input_path):
+    df = pd.read_csv(input_path)
 
     profile = ProfileReport(
         df,
@@ -15,4 +16,8 @@ def generate_profile():
 
 
 if __name__ == "__main__":
-    generate_profile()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--input", required=True)
+    args = parser.parse_args()
+
+    generate_profile(args.input)

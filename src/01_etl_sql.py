@@ -1,5 +1,11 @@
-import pandas as pd 
-df = pd.read_csv("data/E Commerce Dataset.csv")
+import pandas as pd
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--input", required=True)
+args = parser.parse_args()
+
+df = pd.read_csv(args.input)
 print("First 5 Rows :")
 print(df.head())
 print("\nShape :")

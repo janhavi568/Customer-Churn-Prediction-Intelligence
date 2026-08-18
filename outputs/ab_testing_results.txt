@@ -1,0 +1,15 @@
+DAY 9 - A/B TESTING RESULTS
+---------------------------
+Control Group Size: 2817
+Variant Group Size: 2813
+
+Control Churn Rate: 0.1668441604543841
+Variant Churn Rate: 0.169925346605048
+
+Control Retention Rate: 0.8331558395456159
+Variant Retention Rate: 0.830074653394952
+
+Z-Score: -0.30890899232497904
+P-Value: 0.7573907562503035
+
+Result: No statistically significant difference.
